@@ -117,4 +117,4 @@
 
 ## 8. Deliverables
 
-`CPI_Inflation_Analysis.xlsx` (Raw → Clean → Calc → Pivots → Tests → Dashboard) and a 1-page memo, "What drove inflation in the last 12 months?".
+`deliverable/CPI_Inflation_Analysis.xlsx` (Raw → Clean → Calc → Pivots → Tests → Dashboard) and a 1-page memo, "What drove inflation in the last 12 months?".
