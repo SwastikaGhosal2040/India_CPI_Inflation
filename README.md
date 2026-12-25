@@ -2,6 +2,16 @@
 
 **Module:** Excel  **Dataset:** CPI from MoSPI via [IndiaInflation.com](https://indiainflation.com/data) (credit IndiaInflation.com). Official source: [data.gov.in](https://www.data.gov.in/catalog/all-india-consumer-price-index-ruralurban-0).  **Column profile:** [DATA_PROFILE.md](DATA_PROFILE.md)
 
+## Dashboard
+
+**Page 1: overview**
+
+![Page 1: KPIs, inflation trend, categories and states, August 2026](deliverable/Dashboard_Page_1_Overview.png)
+
+**Page 2: drivers and detail**
+
+![Page 2: what is driving inflation, by category and item, August 2026](deliverable/Dashboard_Page_2_Drivers.png)
+
 ---
 
 ## 1. Project description
